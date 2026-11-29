@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="playground" fetch="https://github.com/Nokia-Playground" revision="lineage-17.1" />
+
+  <project path="device/nokia/PL2" name="android_device_nokia_PL2" remote="playground" />
+  <project path="device/nokia/sdm660-common" name="android_device_nokia_sdm660-common" remote="playground" />
+  <project path="kernel/nokia/sdm660" name="android_kernel_nokia_sdm660" remote="playground" />
+  <project path="vendor/nokia" name="proprietary_vendor_nokia_10" remote="playground" />
+
+  <!-- Core Framework Override -->
+  <remove-project name="LineageOS-Revived/android_frameworks_base" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="playground" />
+</manifest>
