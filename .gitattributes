@@ -1,0 +1,18 @@
+* text=auto
+*.sh text eol=lf
+*.patch text eol=lf
+*.py text eol=lf
+*.xml text eol=lf
+*.mk text
+*.prop text
+*.rc text eol=lf
+*.te text
+*.bp text
+*.java text
+*.kt text
+*.png binary
+*.ttf binary
+*.bin binary
+*.apk binary
+*.img binary
+*.jar binary
