@@ -47,7 +47,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/nfc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     $(DEVICE_PATH)/nfc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
-    $(DEVICE_PATH)/nfc/libnfc-sec-vendor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-sec-vendor.conf
+    $(DEVICE_PATH)/nfc/libnfc-sec-vendor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-sec-vendor.conf \
+    $(DEVICE_PATH)/fonts/GoogleSansRounded-Bold.ttf:$(TARGET_COPY_OUT_SYSTEM)/fonts/GoogleSansRounded-Bold.ttf
 
 # Ramdisk
 PRODUCT_PACKAGES += \
@@ -55,3 +56,10 @@ PRODUCT_PACKAGES += \
 
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/nokia/PL2/PL2-vendor.mk)
+
+
+# PLate.Launcher (Desktop Mode)
+PRODUCT_PACKAGES += \
+    PLateLauncher \
+    privapp-permissions-com.plate.launcher.xml \
+    default-permissions-com.plate.launcher.xml
