@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: The Clover Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="config_enableAutoPowerModes">true</bool>
+
+    <string-array name="config_ephemeralResolverPackage" translatable="false">
+        <item>com.google.android.gms</item>
+    </string-array>
+
+    <string-array name="config_forceQueryablePackages" translatable="false">
+        <item>com.android.settings</item>
+        <item>com.google.android.gms</item>
+        <item>com.android.vending</item>
+    </string-array>
+
+    <bool name="config_enablePrimaryLocationTimeZoneProvider">true</bool>
+    <string name="config_primaryLocationTimeZoneProviderPackageName" translatable="false">com.google.android.gms</string>
+
+    <string name="config_defaultNetworkRecommendationProviderPackage" translatable="false">com.google.android.gms</string>
+
+    <string-array name="config_locationProviderPackageNames" translatable="false">
+        <item>com.google.android.gms</item>
+        <item>com.android.location.fused</item>
+    </string-array>
+
+    <string name="config_defaultWallet" translatable="false">com.google.android.gms</string>
+    <string name="config_systemGameService" translatable="false">com.google.android.gms</string>
+    <string name="config_systemActivityRecognizer" translatable="false">com.google.android.gms</string>
+    <string name="config_systemCallStreaming" translatable="false">com.google.android.gms</string>
+    <string name="config_devicePolicyManagementUpdater" translatable="false">com.google.android.gms</string>
+
+    <string name="config_sharedConnectivityServicePackage" translatable="false">com.google.android.gms</string>
+    <string name="config_sharedConnectivityServiceIntentAction" translatable="false">com.google.android.gms.magictether.BIND</string>
+
+    <string name="config_oemCredentialManagerDialogComponent" translatable="false">com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity</string>
+    <string name="config_appsAuthorizedForSharedAccounts" translatable="false">;com.android.vending;com.android.settings;</string>
+    <string name="config_persistentDataPackageName" translatable="false">com.google.android.gms</string>
+    <string name="config_deviceConfiguratorPackageName" translatable="false">com.google.android.gms</string>
+    <string name="config_defaultAutofillService" translatable="false">com.google.android.gms/.autofill.service.AutofillService</string>
+
+    <string name="config_defaultCredentialManagerHybridService" translatable="false">com.google.android.gms/.auth.api.credentials.credman.service.RemoteService</string>
+    <string-array name="config_enabledCredentialProviderService" translatable="false">
+        <item>com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService</item>
+    </string-array>
+    <string-array name="config_primaryCredentialProviderService" translatable="false">
+        <item>com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService</item>
+    </string-array>
+
+    <string-array name="config_allowedSecureInstantAppSettings">
+        <item>advertising_id</item>
+        <item>limit_ad_tracking</item>
+    </string-array>
+
+    <!-- Required because com.google.android.extservices overrides com.android.extservices -->
+    <string name="config_defaultAssistantAccessComponent" translatable="false">com.google.android.ext.services/android.ext.services.notification.Assistant</string>
+    <string name="config_servicesExtensionPackage" translatable="false">com.google.android.ext.services</string>
+
+    <string-array name="config_integrityRuleProviderPackages" translatable="false">
+        <item>com.android.vending</item>
+        <item>com.google.android.gms</item>
+    </string-array>
+
+    <string name="config_defaultNearbySharingComponent" translatable="false">com.google.android.gms/com.google.android.gms.nearby.sharing.send.SendActivity</string>
+    <string name="config_defaultNearbyFastPairSettingsDevicesComponent" translatable="false">com.google.android.gms/com.google.android.gms.nearby.discovery.devices.SavedDevicesSettingsActivity</string>
+    <string name="config_help_url_action_disabled_by_advanced_protection" translatable="false">intent:#Intent;action=com.google.android.gms.settings.ADVANCED_PROTECTION;package=com.google.android.gms;end</string>
+    <string name="config_systemCompanionDeviceProvider" translatable="false">com.google.android.gms</string>
+
+    <string-array name="config_fontManagerServiceCerts" translatable="false">
+        <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
+    </string-array>
+
+    <string name="identity_check_settings_action">com.google.android.gms.personalsafety.settings.IDENTITY_CHECK_SWITCH</string>
+    <string name="identity_check_settings_package_name">com.google.android.gms</string>
+    <string name="config_intrusionDetectionEventTransport" translatable="false">com.google.android.gms/.intrusiondetection.service.IntrusionDetectionEventTransportService</string>
+    <string name="config_systemDependencyInstaller" translatable="false">com.google.android.gms</string>
+
+    <string-array name="config_notificationDefaultUnsupportedAdjustments" translatable="false">
+        <item>key_type</item>
+        <item>key_summarization</item>
+    </string-array>
+
+    <string name="trusted_location_settings_action" translatable="false">com.google.android.gms.significantplaces.settings.TRUSTED_PLACES_SETTINGS</string>
+    <string name="config_allowlistProviderServicePackage">com.google.android.gms</string>
+</resources>

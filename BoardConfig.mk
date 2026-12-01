@@ -9,6 +9,9 @@ DEVICE_PATH := device/nokia/PL2
 # Partitions
 BOARD_SUPER_PARTITION_SYSTEM_DEVICE_SIZE := 3221225472
 BOARD_SUPER_PARTITION_VENDOR_DEVICE_SIZE := 1073741824
+ifeq ($(WITH_GMS),core)
+WITHOUT_RESERVED_SIZE := true
+endif
 
 # Inherit from nokia sdm660-common
 -include device/nokia/sdm660-common/BoardConfigCommon.mk
