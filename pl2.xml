@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com" />
+
+  <!-- Device Trees -->
+  <project path="device/nokia/PL2" name="Nokia-Playground/android_device_nokia_PL2" revision="Clover-4.x" remote="github" />
+  <project path="device/nokia/sdm660-common" name="Nokia-Playground/android_device_nokia_sdm660-common" revision="Clover-4.x" remote="github" />
+
+  <!-- Kernel Sources -->
+  <project path="kernel/nokia/sdm660" name="Nokia-Playground/android_kernel_nokia_sdm660_419" revision="lineage-24.0" remote="github" />
+
+  <!-- Proprietary Vendor Blobs -->
+  <project path="vendor/nokia/PL2" name="Nokia-Playground/proprietary_vendor_nokia_PL2" revision="lineage-24.0" remote="github" />
+  <project path="vendor/nokia/sdm660-common" name="Nokia-Playground/proprietary_vendor_nokia_sdm660-common" revision="lineage-24.0" remote="github" />
+
+  <!-- Hardware NFC (Samsung SLSI) -->
+  <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" revision="lineage-24.0" remote="github" />
+
+  <!-- Dolby Atmos -->
+  <project path="vendor/dolby" name="AndroidOne-Experience/vendor_dolby" revision="v1.2" remote="github" />
+</manifest>
