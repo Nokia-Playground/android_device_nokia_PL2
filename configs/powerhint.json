@@ -89,6 +89,7 @@
         "240000000",
         "160000000"
       ],
+      "DefaultIndex": 5,
       "ResetOnInit": true
     },
     {
@@ -293,50 +294,62 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "1382400"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMinFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "1670400"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMaxFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "1843200"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMaxFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "2208000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "TASchedtuneBoost",
-      "Duration": 600,
-      "Value": "5"
+      "Duration": 1000,
+      "Value": "10"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "ForegroundSchedtuneBoost",
-      "Duration": 600,
-      "Value": "1"
+      "Duration": 1000,
+      "Value": "5"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBWMinFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "2929"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "GPUMinFreq",
-      "Duration": 600,
+      "Duration": 1000,
       "Value": "465000000"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GPUBusMinFreq",
+      "Duration": 1000,
+      "Value": "2086"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GPUIdleTimer",
+      "Duration": 1000,
+      "Value": "10000"
     },
     {
       "PowerHint": "LAUNCH",
