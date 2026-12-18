@@ -20,9 +20,10 @@ It was released in April 2018.
 
 ## Build Instructions (CloverOS)
 
-1. Initialize the CloverOS source tree (shallow clone with `--depth=1`):
+1. Create a working directory and initialize the CloverOS source tree (shallow clone with `--depth=1`):
 
 ```bash
+mkdir -p clover_pl2 && cd clover_pl2
 repo init -u https://github.com/The-Clover-Project/manifest.git -b 17 --git-lfs --depth=1
 ```
 
@@ -39,10 +40,12 @@ curl -fsSL https://raw.githubusercontent.com/Nokia-Playground/android_device_nok
 repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
 ```
 
-4. Set up the build environment, select the target, and start the build:
+4. Set up the build environment (with Core GMS), lunch, and build:
 
 ```bash
 source build/envsetup.sh
+export WITH_GMS=core
+
 lunch clover_PL2-cp2a-userdebug
 m clover
 ```
