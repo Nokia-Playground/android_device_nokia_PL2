@@ -4,6 +4,7 @@
 
   <!-- Device Trees -->
   <project path="device/nokia/PL2" name="Nokia-Playground/android_device_nokia_PL2" revision="Clover-4.x" remote="github" />
+  <project path="device/nokia/DRG" name="Nokia-Playground/android_device_nokia_DRG" revision="Clover-4.x" remote="github" />
   <project path="device/nokia/sdm660-common" name="Nokia-Playground/android_device_nokia_sdm660-common" revision="Clover-4.x" remote="github" />
 
   <!-- Kernel Sources -->
@@ -11,6 +12,7 @@
 
   <!-- Proprietary Vendor Blobs -->
   <project path="vendor/nokia/PL2" name="Nokia-Playground/proprietary_vendor_nokia_PL2" revision="lineage-24.0" remote="github" />
+  <project path="vendor/nokia/DRG" name="Nokia-Playground/proprietary_vendor_nokia_DRG" revision="lineage-24.0" remote="github" />
   <project path="vendor/nokia/sdm660-common" name="Nokia-Playground/proprietary_vendor_nokia_sdm660-common" revision="lineage-24.0" remote="github" />
 
   <!-- Hardware NFC (Samsung SLSI) -->
