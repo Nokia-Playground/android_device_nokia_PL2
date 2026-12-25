@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="github" fetch="https://github.com" />
+  <remote name="playground" fetch="https://github.com/Nokia-Playground" revision="lineage-17.1" />
 
   <!-- Device Trees -->
-  <project path="device/nokia/PL2" name="Nokia-Playground/android_device_nokia_PL2" revision="lineage-17.1" remote="github" />
-  <project path="device/nokia/sdm660-common" name="Nokia-Playground/android_device_nokia_sdm660-common" revision="lineage-17.1" remote="github" />
+  <project path="device/nokia/PL2" name="android_device_nokia_PL2" remote="playground" />
+  <project path="device/nokia/sdm660-common" name="android_device_nokia_sdm660-common" remote="playground" />
 
   <!-- Kernel Source -->
-  <project path="kernel/nokia/sdm660" name="Nokia-Playground/android_kernel_nokia_sdm660" revision="lineage-17.1" remote="github" />
+  <project path="kernel/nokia/sdm660" name="android_kernel_nokia_sdm660" remote="playground" />
 
   <!-- Proprietary Vendor Blobs -->
-  <project path="vendor/nokia" name="Nokia-Playground/proprietary_vendor_nokia_10" revision="lineage-17.1" remote="github" />
+  <project path="vendor/nokia" name="proprietary_vendor_nokia_10" remote="playground" />
 
   <!-- Core Framework Override -->
   <remove-project name="LineageOS-Revived/android_frameworks_base" />
-  <project path="frameworks/base" name="Nokia-Playground/android_frameworks_base" revision="lineage-17.1" remote="github" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="playground" />
 </manifest>
