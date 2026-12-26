@@ -18,4 +18,31 @@ It was released in April 2018.
 
 ![Nokia 6.1](https://cdn2.gsmarena.com/vv/pics/nokia/nokia-6-2018-1.jpg)
 
+## Building ArrowOS-HK 13.1
+
+```bash
+# 1. Create and enter a fresh working folder
+mkdir -p arrow_hk_pl2 && cd arrow_hk_pl2
+
+# 2. Initialize ArrowOS-HK (arrow-13.1)
+repo init -u https://github.com/ArrowOS-HK/android_manifest.git -b arrow-13.1 --git-lfs --depth=1
+
+# 3. Add the PL2 local manifest
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/Nokia-Playground/android_device_nokia_PL2/arrow-13.1/pl2.xml -o .repo/local_manifests/pl2.xml
+
+# 4. Sync the source tree
+repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
+
+# 5. Set up build environment
+source build/envsetup.sh
+
+# Optional: include GApps (omit for vanilla build)
+export ARROW_GAPPS=true
+
+# 6. Select target and build
+lunch arrow_PL2-userdebug
+m bacon -k 0 -j$(nproc --all)
+```
+
 **Copyright 2019 - The LineageOS Project**
