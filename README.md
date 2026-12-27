@@ -6,7 +6,7 @@ It was released in April 2018.
 | Basic                   | Spec Sheet                                                                                                                     |
 | -----------------------:|:------------------------------------------------------------------------------------------------------------------------------ |
 | CPU                     | Octa-core 2.2 GHz Cortex-A53                                                                                                   |
-| Chipset                 | Qualcomm SDM630 Snapdragon 660                                                                                                 |
+| Chipset                 | Qualcomm SDM630 Snapdragon 630                                                                                                 |
 | GPU                     | Adreno 508                                                                                                                     |
 | Memory                  | 3/4 GB RAM                                                                                                                     |
 | Shipped Android Version | 8.1                                                                                                                            |
@@ -18,14 +18,14 @@ It was released in April 2018.
 
 ![Nokia 6.1](https://cdn2.gsmarena.com/vv/pics/nokia/nokia-6-2018-1.jpg)
 
-## Building ArrowOS-HK 13.1
+## Building ArrowOS-HK 13.1 (ext)
 
 ```bash
 # 1. Create and enter a fresh working folder
-mkdir -p arrow_hk_pl2 && cd arrow_hk_pl2
+mkdir -p arrow_hk_ext_pl2 && cd arrow_hk_ext_pl2
 
-# 2. Initialize ArrowOS-HK (arrow-13.1)
-repo init -u https://github.com/ArrowOS-HK/android_manifest.git -b arrow-13.1 --git-lfs --depth=1
+# 2. Initialize ArrowOS-HK (arrow-13.1_ext)
+repo init -u https://github.com/ArrowOS-HK/android_manifest.git -b arrow-13.1_ext --git-lfs --depth=1
 
 # 3. Add the PL2 local manifest
 mkdir -p .repo/local_manifests
