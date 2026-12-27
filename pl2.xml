@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Device Trees -->
-  <project path="device/nokia/PL2" name="Nokia-Playground/android_device_nokia_PL2" revision="arrow-13.1" remote="github" />
-  <project path="device/nokia/sdm660-common" name="Nokia-Playground/android_device_nokia_sdm660-common" revision="arrow-13.1" remote="github" />
+  <!-- Device Trees (Linux 4.19) -->
+  <project path="device/nokia/PL2" name="Nokia-Playground/android_device_nokia_PL2" revision="arrow-13.1-419" remote="github" />
+  <project path="device/nokia/sdm660-common" name="Nokia-Playground/android_device_nokia_sdm660-common" revision="arrow-13.1-419" remote="github" />
 
-  <!-- Kernel Sources -->
-  <project path="kernel/nokia/sdm660" name="Nokia-Playground/android_kernel_nokia_sdm660" revision="lineage-20" remote="github" />
+  <!-- Kernel Sources (Linux 4.19) -->
+  <project path="kernel/nokia/sdm660" name="Nokia-Playground/android_kernel_nokia_sdm660_419" revision="Arrow-419" remote="github" />
 
   <!-- Proprietary Vendor Blobs -->
   <project path="vendor/nokia/PL2" name="Nokia-Playground/proprietary_vendor_nokia_PL2" revision="lineage-20" remote="github" />
