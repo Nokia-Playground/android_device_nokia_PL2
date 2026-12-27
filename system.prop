@@ -1,0 +1,11 @@
+# ArrowOS-HK Ext Hardware Description
+ro.ext.maintainer=Abhi
+ro.ext.brand=Nokia
+ro.ext.model=Nokia 6.1
+ro.ext.processor=Snapdragon 630
+ro.ext.processor.detail=Qualcomm SDM630 | 4x 2.15GHz + 4x 1.84GHz Cortex-A53 | Adreno 508 | 14nm
+ro.ext.display=1920 x 1080 (5.5" IPS)
+ro.ext.battery=3000
+ro.ext.camera.front=8
+ro.ext.camera.rear=16
+ro.ext.system_core=Android One Core
