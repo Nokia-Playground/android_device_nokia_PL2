@@ -33,7 +33,10 @@ TARGET_BOOTLOADER_BOARD_NAME := sdm630
 TARGET_SCREEN_DENSITY := 420
 
 # Kernel
-TARGET_KERNEL_CONFIG := nokia_defconfig
+TARGET_KERNEL_CONFIG := \
+    vendor/sdm660-perf_defconfig \
+    vendor/nokia/nokia.config \
+    vendor/nokia/PL2.config
 
 # Partitions
 BOARD_BOOTIMAGE_PARTITION_SIZE := 67108864
